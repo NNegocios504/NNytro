@@ -153,3 +153,61 @@
 .music-youtube-controls button:hover,.music-youtube-controls button:focus-visible,.music-youtube-controls a:hover,.music-youtube-controls a:focus-visible { border-color:#86e4de; color:#e9ffff; background:rgba(95,210,218,.15); outline:2px solid #86e4de; outline-offset:2px; }
 @media(max-width:760px) { .music-listening { grid-template-columns:1fr; } .music-feature { margin-top:2.5rem; } }
 
+
+
+/* Contrataciones para eventos de Minecraft: dúo Nnytro + Shiden. */
+.minecraft-booking {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  width: min(100%, 1120px);
+  margin: 0 auto clamp(3rem, 7vw, 5rem);
+  padding: clamp(1.35rem, 4vw, 2.6rem);
+  overflow: hidden;
+  border: 1px solid rgba(125, 234, 255, .46);
+  background:
+    radial-gradient(ellipse at 90% 12%, rgba(125, 234, 255, .13), transparent 32rem),
+    linear-gradient(115deg, rgba(31, 16, 71, .94), rgba(5, 13, 39, .94) 65%, rgba(24, 12, 58, .94));
+  box-shadow: inset 0 0 32px rgba(114, 89, 221, .13), 0 18px 44px rgba(0, 0, 0, .34);
+}
+.minecraft-booking::after {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(0deg, rgba(195, 183, 255, .035) 0 1px, transparent 1px 4px);
+  content: "";
+  pointer-events: none;
+}
+.minecraft-booking-copy,
+.minecraft-booking-action { position: relative; z-index: 1; }
+.minecraft-booking .music-eyebrow { color: var(--music-cyan); }
+.minecraft-booking h2 {
+  margin: .5rem 0 .75rem;
+  color: #fff;
+  font: clamp(2rem, 4.8vw, 3.8rem)/1 'Comico', sans-serif;
+  font-family: Comico, Arial, sans-serif !important;
+  -webkit-text-stroke: 0 !important;
+  letter-spacing: normal !important;
+  line-height: 1.15;
+  text-shadow: 2px 3px 0 rgba(20, 8, 62, .85), 0 0 22px rgba(133, 92, 255, .3);
+}
+.minecraft-booking-names {
+  margin: 0;
+  color: var(--music-cyan);
+  font: 700 .76rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.minecraft-booking-description {
+  max-width: 45rem;
+  margin: .9rem 0 0;
+  color: #d6def9;
+  font: 1rem/1.7 'Comico', sans-serif;
+}
+.minecraft-booking .music-cta { margin-top: 0; white-space: nowrap; }
+@media (max-width: 760px) {
+  .minecraft-booking { grid-template-columns: 1fr; align-items: start; }
+  .minecraft-booking-action { justify-self: start; }
+  .minecraft-booking .music-cta { white-space: normal; }
+}
