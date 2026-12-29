@@ -1,50 +1,50 @@
 const commissionGroups = [
   { id: 'portadas', title: 'Portada', intro: 'Diseño visual para tu música o proyecto.', items: [
-    { id: 'portada-normal', name: 'Diseño y edición · portada normal', price: 4, originalPrice: 5, example: '4Real portada', src: './assets/gallery/portadas/portadas/4Real portada/4Real Final.webp', note: 'Collage y diseño de portada' },
-    { id: 'portada-dibujo', name: 'Dibujo + edición · portada', price: 8, originalPrice: 10, example: 'BrokenCodes · dibujo de portada', src: './assets/gallery/portadas/portadas/brokencodes Dibujo portada.webp', note: 'Ilustración integrada a una portada' }
+    { id: 'portada-normal', name: 'Diseño y edición · portada normal', price: 3.25, originalPrice: 5, example: '4Real portada', src: './assets/gallery/portadas/portadas/4Real portada/4Real Final.webp', note: 'Collage y diseño de portada' },
+    { id: 'portada-dibujo', name: 'Dibujo + edición · portada', price: 6.5, originalPrice: 10, example: 'BrokenCodes · dibujo de portada', src: './assets/gallery/portadas/portadas/brokencodes Dibujo portada.webp', note: 'Ilustración integrada a una portada' }
   ]},
   { id: 'miniaturas', title: 'Miniaturas', intro: 'Diseño para videos, canales y publicaciones.', items: [
-    { id: 'miniatura-normal', name: 'Miniatura normal', price: 4, originalPrice: 5 },
-    { id: 'miniatura-render', name: 'Miniatura + render', price: 12, originalPrice: 15, example: '__Sunn · Séptimo Refugio', src: './assets/gallery/miniaturas/miniaturas/miniatura-matt-7ref-recuperado.png' },
-    { id: 'miniatura-dibujo', name: 'Miniatura + dibujo', price: 20, originalPrice: 25, related: 'Ejemplo relacionado; no es una miniatura publicada', example: 'Ruby7TY · dibujo final', src: './assets/gallery/dibujos/dibujos/Ruby7TY Dibujo, Portada/final.webp' }
+    { id: 'miniatura-normal', name: 'Miniatura normal', price: 3.25, originalPrice: 5 },
+    { id: 'miniatura-render', name: 'Miniatura + render', price: 9.75, originalPrice: 15, example: '__Sunn · Séptimo Refugio', src: './assets/gallery/miniaturas/miniaturas/miniatura-matt-7ref-recuperado.png' },
+    { id: 'miniatura-dibujo', name: 'Miniatura + dibujo', price: 16.25, originalPrice: 25, related: 'Ejemplo relacionado; no es una miniatura publicada', example: 'Ruby7TY · dibujo final', src: './assets/gallery/dibujos/dibujos/Ruby7TY Dibujo, Portada/final.webp' }
   ]},
   { id: 'edicion-video', title: 'Edición de video', intro: 'Montaje, ritmo y tratamiento visual según tu proyecto.', items: [
-    { id: 'visualizers', name: 'Visualizers', price: 8, originalPrice: 10 }, { id: 'videoclip', name: 'Videoclip', price: 12, originalPrice: 15 }, { id: 'video-normal', name: 'Video normal', price: 20, originalPrice: 25 }, { id: 'video-vertical', name: 'Video vertical corto', price: 12, originalPrice: 15 }
+    { id: 'visualizers', name: 'Visualizers', price: 6.5, originalPrice: 10 }, { id: 'videoclip', name: 'Videoclip', price: 9.75, originalPrice: 15 }, { id: 'video-normal', name: 'Video normal', price: 16.25, originalPrice: 25 }, { id: 'video-vertical', name: 'Video vertical corto', price: 9.75, originalPrice: 15 }
   ]},
   { id: 'edicion-imagen', title: 'Edición de imagen', intro: 'Una imagen intervenida para llevarla a la idea que tenés.', items: [
-    { id: 'edicion-imagen', name: 'Edición', price: 4, originalPrice: 5, example: '444 · edición experimental', src: './assets/gallery/portadas/portadas/444.webp', note: 'Edición experimental de una foto' }
+    { id: 'edicion-imagen', name: 'Edición', price: 3.25, originalPrice: 5, example: '444 · edición experimental', src: './assets/gallery/portadas/portadas/444.webp', note: 'Edición experimental de una foto' }
   ]},
   { id: 'renders', title: 'Renders', intro: 'Escenas 3D para tu personaje, mundo u objeto.', items: [
-    { id: 'render-skin', name: 'Render de skin Minecraft', price: 8, originalPrice: 10, example: 'Didy · render de skin Minecraft', src: './assets/gallery/matt/matt/didy-render.png', note: 'Render de skin de Minecraft' },
-    { id: 'render-general', name: 'Render de cualquier cosa', price: 8, originalPrice: 10, example: 'UnderNews Anuncios', src: './assets/gallery/renders/renders/UnderNews Anuncios.webp' }
+    { id: 'render-skin', name: 'Render de skin Minecraft', price: 6.5, originalPrice: 10, example: 'Didy · render de skin Minecraft', src: './assets/gallery/matt/matt/didy-render.png', note: 'Render de skin de Minecraft' },
+    { id: 'render-general', name: 'Render de cualquier cosa', price: 6.5, originalPrice: 10, example: 'UnderNews Anuncios', src: './assets/gallery/renders/renders/UnderNews Anuncios.webp' }
   ]},
   { id: 'animacion-blender', title: 'Animación en Blender', intro: 'Movimiento y escenas 3D pensados para tu proyecto.', items: [
-    { id: 'animacion-blender', name: 'Animación', price: 20, originalPrice: 25, related: 'Ejemplo relacionado: proyecto con animación 3D', example: 'Séptimo Refugio · proyecto 3D', src: './assets/gallery/dibujos/dibujos/Render Anuncio 7Refugio/Boceto final.webp' }
+    { id: 'animacion-blender', name: 'Animación', price: 16.25, originalPrice: 25, related: 'Ejemplo relacionado: proyecto con animación 3D', example: 'Séptimo Refugio · proyecto 3D', src: './assets/gallery/dibujos/dibujos/Render Anuncio 7Refugio/Boceto final.webp' }
   ]},
   { id: 'blockbench', title: 'Blockbench Minecraft', intro: 'Modelos, skins, criaturas y recursos para Minecraft.', items: [
-    { id: 'skin-minecraft', name: 'Skins Minecraft', price: 4, originalPrice: 5, example: 'Shiden, Wasabi y NNytro · skins', src: './assets/gallery/skins/skins/Shiden, Wasabi, NNytro Skins.webp', note: 'Skins diseñadas en Blockbench' },
-    { id: 'objetos-bloques', name: 'Objetos o bloques', price: 8, originalPrice: 10, examples: [
+    { id: 'skin-minecraft', name: 'Skins Minecraft', price: 3.25, originalPrice: 5, example: 'Shiden, Wasabi y NNytro · skins', src: './assets/gallery/skins/skins/Shiden, Wasabi, NNytro Skins.webp', note: 'Skins diseñadas en Blockbench' },
+    { id: 'objetos-bloques', name: 'Objetos o bloques', price: 6.5, originalPrice: 10, examples: [
       { name: 'Diarios · Gravity Core', src: './assets/gallery/modeloss blockbench/modeloss blockbench/Diarios Gravity Core.webp' },
       { name: 'Borramentes · Gravity Core', src: './assets/gallery/modeloss blockbench/modeloss blockbench/Gravity Core Borramentes objeto.png' }
     ], note: 'Objetos modelados para Gravity Core' },
-    { id: 'texturas', name: 'Texturas', price: 4, originalPrice: 5, related: 'Ejemplo relacionado: texturas UV de un modelo', example: 'Gnomos · Gravity Core', src: './assets/gallery/modeloss blockbench/modeloss blockbench/Gnomos Gravity Core.webp' },
-    { id: 'mob-sin-animacion', name: 'Mobs (sin animaciones)', price: 16, originalPrice: 20, examples: [
+    { id: 'texturas', name: 'Texturas', price: 3.25, originalPrice: 5, related: 'Ejemplo relacionado: texturas UV de un modelo', example: 'Gnomos · Gravity Core', src: './assets/gallery/modeloss blockbench/modeloss blockbench/Gnomos Gravity Core.webp' },
+    { id: 'mob-sin-animacion', name: 'Mobs (sin animaciones)', price: 13, originalPrice: 20, examples: [
       { name: 'Cobblewonker · Gravity Core', src: './assets/gallery/modeloss blockbench/modeloss blockbench/Gravity Core Cobblewonker sin animacion.png' }
     ] },
-    { id: 'mob-con-animacion', name: 'Mobs (con animaciones)', price: 20, originalPrice: 25, examples: [
+    { id: 'mob-con-animacion', name: 'Mobs (con animaciones)', price: 16.25, originalPrice: 25, examples: [
       { name: 'Gnomo en ataque · Gravity Core', src: './assets/gallery/modeloss blockbench/modeloss blockbench/Gnomo ataque Gravity Core.webp' },
       { name: 'Gnomo animado · Gravity Core', src: './assets/gallery/modeloss blockbench/modeloss blockbench/Gravity Core Gnomo animado.png' }
     ] }
   ]},
   { id: 'texture-pack', title: 'Texture pack custom', intro: 'Recursos visuales para personalizar tu experiencia.', items: [
-    { id: 'texture-basico', name: 'Texture pack básico', price: 16, originalPrice: 20 }, { id: 'texture-completo', name: 'Texture pack completo', price: 28, originalPrice: 35 },
-    { id: 'texture-ui', name: 'Solo diseño de UIs', price: 12, originalPrice: 15, example: 'Gravity Core · menú azul', src: './assets/gallery/menus/menus/GravityCore menu azul.webp', note: 'Menú y diseño de interfaz' }
+    { id: 'texture-basico', name: 'Texture pack básico', price: 13, originalPrice: 20 }, { id: 'texture-completo', name: 'Texture pack completo', price: 22.75, originalPrice: 35 },
+    { id: 'texture-ui', name: 'Solo diseño de UIs', price: 9.75, originalPrice: 15, example: 'Gravity Core · menú azul', src: './assets/gallery/menus/menus/GravityCore menu azul.webp', note: 'Menú y diseño de interfaz' }
   ]},
   { id: 'dibujos', title: 'Dibujos', intro: 'Desde un primer boceto hasta una ilustración terminada.', items: [
-    { id: 'boceto-basico', name: 'Bocetos básicos', price: 8, originalPrice: 10, example: 'Lordkai OC', src: './assets/gallery/dibujos/dibujos/Lordkai OC.webp' },
-    { id: 'dibujo-color', name: 'Dibujo con coloreado básico', price: 20, originalPrice: 25, example: 'Ruby7TY · dibujo a color', src: './assets/gallery/dibujos/dibujos/Ruby7TY Dibujo, Portada/medio.webp' },
-    { id: 'dibujo-completo', name: 'Dibujo completo', price: 28, originalPrice: 35, example: 'Nyxza dibujo OC', src: './assets/gallery/dibujos/dibujos/Nyxza dibujo OC.webp' },
-    { id: 'concept-art', name: 'Concept arts', price: 24, originalPrice: 30, example: 'Tryer OC', src: './assets/gallery/dibujos/dibujos/Tryer OC.webp' }
+    { id: 'boceto-basico', name: 'Bocetos básicos', price: 6.5, originalPrice: 10, example: 'Lordkai OC', src: './assets/gallery/dibujos/dibujos/Lordkai OC.webp' },
+    { id: 'dibujo-color', name: 'Dibujo con coloreado básico', price: 16.25, originalPrice: 25, example: 'Ruby7TY · dibujo a color', src: './assets/gallery/dibujos/dibujos/Ruby7TY Dibujo, Portada/medio.webp' },
+    { id: 'dibujo-completo', name: 'Dibujo completo', price: 22.75, originalPrice: 35, example: 'Nyxza dibujo OC', src: './assets/gallery/dibujos/dibujos/Nyxza dibujo OC.webp' },
+    { id: 'concept-art', name: 'Concept arts', price: 19.5, originalPrice: 30, example: 'Tryer OC', src: './assets/gallery/dibujos/dibujos/Tryer OC.webp' }
   ]}
 ];
 
@@ -287,7 +287,7 @@ function makeServiceCard(item) {
   } else { visual.textContent = t('EJEMPLO PRÓXIMAMENTE'); }
   const body = document.createElement('div'); body.className = 'commission-service-copy';
   const title = document.createElement('h4'); title.textContent = t(item.name);
-  const price = document.createElement('p'); price.className = 'commission-price'; price.innerHTML = `<span class="commission-discount-tag">−20%</span><span class="commission-price-values"><del class="commission-original-price">${formatLocalPrice(item.originalPrice)}</del><strong>${formatLocalPrice(item.price)}</strong></span>`;
+  const price = document.createElement('p'); price.className = 'commission-price'; price.innerHTML = `<span class="commission-discount-tag">−35%</span><span class="commission-price-values"><del class="commission-original-price">${formatLocalPrice(item.originalPrice)}</del><strong>${formatLocalPrice(item.price)}</strong></span>`;
   body.append(title, price);
   if (item.related || item.note) { const note = document.createElement('p'); note.className = 'commission-example-note'; note.textContent = t(item.related || item.note); body.append(note); }
   const button = document.createElement('button'); button.type = 'button'; button.className = 'commission-add-button'; button.dataset.addService = item.id; button.setAttribute('aria-label', `${t('Agregar')} ${t(item.name)} ${t('al pedido')}`); button.innerHTML = `<span>${t('Agregar al pedido')}</span><b aria-hidden="true">＋</b>`;
